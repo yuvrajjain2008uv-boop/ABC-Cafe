@@ -42,6 +42,21 @@ img{
     display: flex;
 }
 
+.main h1{
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+}
+
+.main p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.main a{
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
 .photo{
     margin: 5px;
     height: 450px;
