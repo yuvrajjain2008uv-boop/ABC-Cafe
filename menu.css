@@ -42,18 +42,18 @@ img{
     display: flex;
 }
 
-.main h1{
-    font-family: "Playfair Display", serif;
+.main h1 {
+    font-family: Georgia, serif;
     font-weight: 700;
 }
 
-.main p{
-    font-family: "Poppins", sans-serif;
+.main p {
+    font-family: "Trebuchet MS", sans-serif;
     font-weight: 400;
 }
 
-.main a{
-    font-family: "Poppins", sans-serif;
+.main a {
+    font-family: "Trebuchet MS", sans-serif;
     font-weight: 500;
 }
 
